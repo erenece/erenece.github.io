@@ -33,11 +33,11 @@
       const d = i - pos;
       const near = clamp(d, -1, 1);
       const far = d - near;               // ortadakinin komşusundan sonrası
-      const x = (near * 0.74 + far * 0.25) * width * spread;
-      const z = -Math.abs(near) * width * 0.42 - Math.abs(far) * width * 0.05;
-      cover.style.transform = `translate3d(${x}px,0,${z}px) rotateY(${-near * 56 * spread}deg)`;
+      const x = (near * 0.84 + far * 0.46) * width * spread;
+      const z = -Math.abs(near) * width * 0.34 - Math.abs(far) * width * 0.1;
+      cover.style.transform = `translate3d(${x}px,0,${z}px) rotateY(${-near * 40 * spread}deg)`;
       cover.style.zIndex = 100 - Math.round(Math.abs(d) * 10);
-      shades[i].style.opacity = Math.min(0.72, Math.abs(near) * 0.34 + Math.abs(far) * 0.14);
+      shades[i].style.opacity = Math.min(0.5, Math.abs(near) * 0.1 + Math.abs(far) * 0.2);
     });
 
     const index = clamp(Math.round(pos), 0, last);
