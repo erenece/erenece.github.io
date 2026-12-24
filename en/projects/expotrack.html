@@ -3,97 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ExpoTrack — Ece Eren</title>
-  <meta name="description" content="A web app for organising trade fairs: events, participating companies and their relations, with Excel import and export.">
+  <title>ExpoTrack | Ece Eren</title>
+  <meta name="description" content="A web app that keeps trade fairs, participating companies and their relations in one place, with Excel import and export.">
   <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://erenece.github.io/en/projects/expotrack.html">
+  <link rel="alternate" hreflang="tr" href="https://erenece.github.io/projeler/expotrack.html">
+  <link rel="alternate" hreflang="en" href="https://erenece.github.io/en/projects/expotrack.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ExpoTrack | Ece Eren">
+  <meta property="og:description" content="A web app that keeps trade fairs, participating companies and their relations in one place, with Excel import and export.">
+  <meta property="og:image" content="https://erenece.github.io/assets/work/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" hreflang="en" href="/en/projects/expotrack.html">
-  <link rel="alternate" hreflang="tr" href="/projeler/expotrack.html">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400..700&display=swap">
   <link rel="stylesheet" href="/assets/css/style.css">
-  <script src="/assets/js/cursor.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#icerik">Skip to content</a>
 
-  <!-- ===== NAVBAR ===== -->
+  <!-- ===== ÜST MENÜ ===== -->
   <header class="nav">
-    <a class="nav__logo" href="/en/">ece<span class="dot"></span></a>
-    <nav class="nav__links" aria-label="Main menu">
+    <a class="nav__name" href="/en/">Ece Eren</a>
+    <nav class="nav__links" aria-label="Menu">
       <a href="/en/#work">Work</a>
       <a href="/en/#services">Services</a>
       <a href="/en/#about">About</a>
-      <a href="/en/#certificates">Certificates</a>
     </nav>
-    <a class="nav__lang" href="/projeler/expotrack.html" hreflang="tr" lang="tr" title="Türkçe’ye geç">TR</a>
-    <a class="btn btn--solid" href="/en/#contact">Contact</a>
+    <a class="nav__lang" href="/projeler/expotrack.html" hreflang="tr" title="Türkçe sürüm">TR</a>
+    <a class="btn btn--main" href="/en/#contact">Contact</a>
+    <button class="btn nav__toggle" type="button" popovertarget="menu">Menu</button>
   </header>
+  <nav class="menu" id="menu" popover aria-label="Menu">
+      <a href="/en/#work">Work</a>
+      <a href="/en/#services">Services</a>
+      <a href="/en/#about">About</a>
+      <a href="/en/#contact">Contact</a>
+  </nav>
 
-  <main class="container">
+  <main id="icerik">
 
-    <!-- ===== BAŞLIK ===== -->
-    <section class="project-hero">
-      <a class="back rise" href="/en/#work">← All projects</a>
-      <span class="label label--pill rise"><span class="dot"></span>Project · 04 / 04</span>
-      <h1 class="display rise rise--2">ExpoTrack</h1>
-      <p class="project-hero__summary rise rise--3">A web app for organising trade fairs: events, participating companies and their relations, with Excel import and export.</p>
-      <dl class="meta rise rise--4">
-        <div><dt>Role</dt><dd>Developer</dd></div>
-        <div><dt>Context</dt><dd>Mersin University · Graduation project</dd></div>
-        <div><dt>Date</dt><dd>May 2025</dd></div>
-      </dl>
-    </section>
-
-    <!-- ===== GÖRSEL / VİDEO ===== -->
-    <section class="reveal">
-        <div class="stage stage--type" aria-hidden="true">
-          <span class="dot"></span><span class="dot"></span>
-          <p class="display">Expo<br>Track</p>
-        </div>
-    </section>
-
-    <!-- ===== DETAYLAR ===== -->
-    <section class="section details">
-      <div class="reveal">
-        <h2>Highlights</h2>
-        <ol class="highlights">
-              <li>Create, update and list fairs and the companies taking part in each one</li>
-              <li>Bulk import participant lists from Excel and export event data back to Excel</li>
-              <li>ASP.NET Core MVC structure with Entity Framework Core and SQL Server</li>
-              <li>User accounts with login</li>
-        </ol>
+    <article class="wrap project">
+      <div class="project__top">
+        <h1>ExpoTrack</h1>
+        <p>A web app that keeps trade fairs, participating companies and their relations in one place, with Excel import and export.</p>
       </div>
-      <aside class="side reveal">
-        <div>
-          <h2>Tech stack</h2>
-          <div class="chips"><span class="chip">C#</span><span class="chip">ASP.NET Core MVC</span><span class="chip">Entity Framework Core</span><span class="chip">SQL Server</span><span class="chip">Excel</span></div>
+
+      <div class="project__body">
+        <div class="prose">
+        <section>
+          <h2>What’s inside?</h2>
+          <ul>
+            <li>Create, update and list fairs and participating companies</li>
+            <li>Bulk import of participant lists from Excel and export back to Excel</li>
+            <li>User accounts with login</li>
+            <li>ASP.NET Core MVC structure with Entity Framework Core and SQL Server</li>
+          </ul>
+        </section>
         </div>
-        <a class="btn btn--solid" href="https://github.com/erenece/ExpoTrack" target="_blank" rel="noopener">View on GitHub ↗</a>
-      </aside>
-    </section>
-
-    <!-- ===== SONRAKİ PROJE ===== -->
-    <a class="next" href="/en/projects/gastromic.html">
-      <div>
-        <span class="label">Next project</span>
-        <strong class="display">Gastromic</strong>
+        <dl class="meta">
+          <div><dt>My role</dt><dd>Developer</dd></div>
+          <div><dt>Context</dt><dd>Mersin University, graduation project</dd></div>
+          <div><dt>Date</dt><dd>May 2025</dd></div>
+          <div><dt>Technologies</dt><dd>C#, ASP.NET Core MVC, Entity Framework Core, SQL Server</dd></div>
+          <div><a class="btn" href="https://github.com/erenece/ExpoTrack" target="_blank" rel="noopener">View code on GitHub</a></div>
+        </dl>
       </div>
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
+    </article>
 
+    <div class="section wrap">
+      <a class="next" href="/en/projects/satis-asistani.html"><h2>Sales Assistant</h2><span>Next project</span></a>
+    </div>
   </main>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <p class="footer__mark display" aria-hidden="true">Ece Eren</p>
-    <div class="footer__meta">
-      <span>© 2026 · Ece Eren</span>
-      <a href="#">Back to top ↑</a>
-      <span>Adana, Türkiye · open to remote work</span>
+  <!-- ===== ALT BİLGİ ===== -->
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <span>© 2026 Ece Eren</span>
+      <a href="https://github.com/erenece" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ece-eren-7806ab247" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#">Back to top</a>
     </div>
+    <p class="foot__name" aria-hidden="true"><span>E</span><span>c</span><span>e</span> <span>E</span><span>r</span><span>e</span><span>n</span></p>
   </footer>
-
 </body>
 </html>

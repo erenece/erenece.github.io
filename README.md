@@ -6,7 +6,7 @@ Personal portfolio of Ece Eren, Full Stack & AI Developer.
 
 ## Stack
 - Plain HTML and CSS, no framework and no build step
-- One small JavaScript file for the cursor trail effect
+- Two small JavaScript files, no libraries: the draggable work showcase and a few helpers
 - Turkish (`/`) and English (`/en/`) versions
 - Hosted on GitHub Pages
 
@@ -17,8 +17,10 @@ en/index.html           Home (EN)
 projeler/*.html         Project pages (TR)
 en/projects/*.html      Project pages (EN)
 assets/css/style.css    All styles
-assets/js/cursor.js     Cursor trail effect
-assets/img, video, cv   Images, demo videos, resumes
+assets/js/flow.js       Work showcase (drag, arrow keys, spring motion)
+assets/js/site.js       Copy e-mail, sticky phone, mobile menu
+assets/work             Project images and share image
+assets/video, cv        Demo videos, resumes
 ```
 
 ## Run locally

@@ -3,102 +3,107 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gastromic — Ece Eren</title>
-  <meta name="description" content="A cross-platform mobile app that plans food routes for travellers based on budget, location and dietary restrictions, filtering out tourist traps.">
+  <title>Gastromic | Ece Eren</title>
+  <meta name="description" content="A mobile app that plans food routes by budget, location and dietary needs, and filters out tourist traps.">
   <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://erenece.github.io/en/projects/gastromic.html">
+  <link rel="alternate" hreflang="tr" href="https://erenece.github.io/projeler/gastromic.html">
+  <link rel="alternate" hreflang="en" href="https://erenece.github.io/en/projects/gastromic.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gastromic | Ece Eren">
+  <meta property="og:description" content="A mobile app that plans food routes by budget, location and dietary needs, and filters out tourist traps.">
+  <meta property="og:image" content="https://erenece.github.io/assets/work/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" hreflang="en" href="/en/projects/gastromic.html">
-  <link rel="alternate" hreflang="tr" href="/projeler/gastromic.html">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400..700&display=swap">
   <link rel="stylesheet" href="/assets/css/style.css">
-  <script src="/assets/js/cursor.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#icerik">Skip to content</a>
 
-  <!-- ===== NAVBAR ===== -->
+  <!-- ===== ÜST MENÜ ===== -->
   <header class="nav">
-    <a class="nav__logo" href="/en/">ece<span class="dot"></span></a>
-    <nav class="nav__links" aria-label="Main menu">
+    <a class="nav__name" href="/en/">Ece Eren</a>
+    <nav class="nav__links" aria-label="Menu">
       <a href="/en/#work">Work</a>
       <a href="/en/#services">Services</a>
       <a href="/en/#about">About</a>
-      <a href="/en/#certificates">Certificates</a>
     </nav>
-    <a class="nav__lang" href="/projeler/gastromic.html" hreflang="tr" lang="tr" title="Türkçe’ye geç">TR</a>
-    <a class="btn btn--solid" href="/en/#contact">Contact</a>
+    <a class="nav__lang" href="/projeler/gastromic.html" hreflang="tr" title="Türkçe sürüm">TR</a>
+    <a class="btn btn--main" href="/en/#contact">Contact</a>
+    <button class="btn nav__toggle" type="button" popovertarget="menu">Menu</button>
   </header>
+  <nav class="menu" id="menu" popover aria-label="Menu">
+      <a href="/en/#work">Work</a>
+      <a href="/en/#services">Services</a>
+      <a href="/en/#about">About</a>
+      <a href="/en/#contact">Contact</a>
+  </nav>
 
-  <main class="container">
+  <main id="icerik">
 
-    <!-- ===== BAŞLIK ===== -->
-    <section class="project-hero">
-      <a class="back rise" href="/en/#work">← All projects</a>
-      <span class="label label--pill rise"><span class="dot"></span>Project · 01 / 04</span>
-      <h1 class="display rise rise--2">Gastromic</h1>
-      <p class="project-hero__summary rise rise--3">A cross-platform mobile app that plans food routes for travellers based on budget, location and dietary restrictions, filtering out tourist traps.</p>
-      <dl class="meta rise rise--4">
-        <div><dt>Role</dt><dd>Product Owner · UI design</dd></div>
-        <div><dt>Context</dt><dd>YZTA Bootcamp · Team of 5</dd></div>
-        <div><dt>Date</dt><dd>Jun – Aug 2026</dd></div>
-      </dl>
-    </section>
-
-    <!-- ===== GÖRSEL / VİDEO ===== -->
-    <section class="reveal">
-        <div class="stage">
-          <div class="phone">
-            <video autoplay muted loop playsinline preload="metadata" poster="/assets/img/gastromic.jpg" aria-label="Gastromic demo">
-              <source src="/assets/video/gastromic.webm" type="video/webm">
-              Your browser can’t play this video.
-            </video>
-          </div>
-        </div>
-    </section>
-
-    <!-- ===== DETAYLAR ===== -->
-    <section class="section details">
-      <div class="reveal">
-        <h2>My contributions</h2>
-        <ol class="highlights">
-              <li>Product Owner across three Scrum sprints: prioritised a ~340-point backlog with MoSCoW in GitHub Projects</li>
-              <li>Designed the app icon and the splash animation</li>
-              <li>Designed and built the Settings and profile screens in Flutter</li>
-              <li>Wrote the sprint documentation and reviews, and worked with the developers on design consistency</li>
-        </ol>
+    <article class="wrap project">
+      <div class="project__top">
+        <h1>Gastromic</h1>
+        <p>A mobile app that plans food routes by budget, location and dietary needs, and filters out tourist traps.</p>
       </div>
-      <aside class="side reveal">
-        <div>
-          <h2>Tech stack</h2>
-          <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">FastAPI</span><span class="chip">Firebase</span><span class="chip">CrewAI</span><span class="chip">RAG</span><span class="chip">Google Places API</span></div>
-            <p>The product’s stack as a team; I didn’t write all of it.</p>
+      <img class="project__cover" src="/assets/work/gastromic.webp" srcset="/assets/work/gastromic-sm.webp 800w, /assets/work/gastromic.webp 1500w" sizes="(max-width: 1360px) 94vw, 1280px" width="1500" height="1000" alt="Gastromic: Food route app for travellers" fetchpriority="high">
+
+      <div class="project__body">
+        <div class="prose">
+        <section>
+          <h2>My contribution</h2>
+          <ul>
+            <li>As Product Owner across three Scrum sprints, I prioritised a backlog of about 340 points</li>
+            <li>I designed the app icon and the splash animation</li>
+            <li>I designed the settings and profile screens and built them in Flutter</li>
+            <li>I wrote the sprint documents and worked with the developers on design consistency</li>
+          </ul>
+        </section>
+        <section>
+          <h2>A team effort</h2>
+          <p>The technologies listed here were used in the team’s product; I did not write all of it.</p>
+        </section>
         </div>
-        <a class="btn btn--solid" href="https://github.com/erenece/Gastromic" target="_blank" rel="noopener">View on GitHub ↗</a>
-      </aside>
-    </section>
-
-    <!-- ===== SONRAKİ PROJE ===== -->
-    <a class="next" href="/en/projects/aura-ai.html">
-      <div>
-        <span class="label">Next project</span>
-        <strong class="display">Aura.AI</strong>
+        <dl class="meta">
+          <div><dt>My role</dt><dd>Product Owner, UI design</dd></div>
+          <div><dt>Context</dt><dd>YZTA Bootcamp, team of 5</dd></div>
+          <div><dt>Date</dt><dd>June – August 2026</dd></div>
+          <div><dt>Technologies</dt><dd>Flutter, Dart, FastAPI, Firebase, CrewAI, RAG, Google Places API</dd></div>
+          <div><a class="btn" href="https://github.com/erenece/Gastromic" target="_blank" rel="noopener">View code on GitHub</a></div>
+        </dl>
       </div>
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
 
+      <!-- Ekran görüntüleri -->
+      <div class="shots">
+        <div class="shots__phones">
+          <img src="/assets/work/gastromic-1.webp" width="640" height="1385" alt="Gastromic screenshot" loading="lazy">
+          <img src="/assets/work/gastromic-2.webp" width="640" height="1385" alt="Gastromic screenshot" loading="lazy">
+        </div>
+        <div class="shots__phones">
+          <video controls preload="none" playsinline poster="/assets/work/gastromic-3.webp" aria-label="Gastromic demo"><source src="/assets/video/gastromic.webm"></video>
+          <img src="/assets/work/gastromic-4.webp" width="584" height="1248" alt="Gastromic screenshot" loading="lazy">
+        </div>
+      </div>
+    </article>
+
+    <div class="section wrap">
+      <a class="next" href="/en/projects/docmind-ai.html"><h2>DocMind-AI</h2><span>Next project</span></a>
+    </div>
   </main>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <p class="footer__mark display" aria-hidden="true">Ece Eren</p>
-    <div class="footer__meta">
-      <span>© 2026 · Ece Eren</span>
-      <a href="#">Back to top ↑</a>
-      <span>Adana, Türkiye · open to remote work</span>
+  <!-- ===== ALT BİLGİ ===== -->
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <span>© 2026 Ece Eren</span>
+      <a href="https://github.com/erenece" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ece-eren-7806ab247" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#">Back to top</a>
     </div>
+    <p class="foot__name" aria-hidden="true"><span>E</span><span>c</span><span>e</span> <span>E</span><span>r</span><span>e</span><span>n</span></p>
   </footer>
-
 </body>
 </html>
