@@ -6,7 +6,7 @@ Personal portfolio of Ece Eren, Full Stack & AI Developer.
 
 ## Stack
 - Plain HTML and CSS, no framework and no build step
-- Two small JavaScript files, no libraries: the draggable work showcase and a few helpers
+- One small JavaScript file, no libraries
 - Turkish (`/`) and English (`/en/`) versions
 - Hosted on GitHub Pages
 
@@ -17,8 +17,7 @@ en/index.html           Home (EN)
 projeler/*.html         Project pages (TR)
 en/projects/*.html      Project pages (EN)
 assets/css/style.css    All styles
-assets/js/flow.js       Work showcase (drag, arrow keys, spring motion)
-assets/js/site.js       Copy e-mail, sticky phone, mobile menu
+assets/js/site.js       Copy e-mail, mobile menu, collapsible lists
 assets/work             Project images and share image
 assets/video, cv        Demo videos, resumes
 ```

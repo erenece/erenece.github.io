@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
     </nav>
     <a class="nav__lang" href="/en/projects/docmind-ai.html" hreflang="en" title="Switch to English">EN</a>
     <a class="btn btn--main" href="/#iletisim">İletişim</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menü</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
       <a href="/#iletisim">İletişim</a>
   </nav>
 
@@ -55,16 +55,20 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>Ne işe yarıyor?</h2>
-          <p>Uzun bir belgede aradığınız bilgiyi sayfa sayfa gezmeden bulmak için. Her cevabın altında hangi bölümlerden üretildiği yazar, böylece doğruluğunu kontrol edebilirsiniz.</p>
+          <h2>Sorun</h2>
+          <p>Uzun bir belgede aradığınız bilgiyi bulmak için sayfa sayfa gezmek gerekiyor.</p>
         </section>
         <section>
-          <h2>Nasıl çalışıyor?</h2>
+          <h2>Benim payım</h2>
+          <p>Kişisel proje; belge işleme, arama, arayüz ve API dahil hepsini ben geliştirdim.</p>
+        </section>
+        <section>
+          <h2>Teknik kararlar</h2>
           <ul>
-            <li>Belgeler parçalanıp vektöre çevriliyor (all-MiniLM-L6-v2) ve FAISS’te indeksleniyor</li>
-            <li>Groq üzerinde çalışan Llama 3.1 8B, cevabı saniyeler içinde üretiyor</li>
-            <li>Streamlit arayüzünün yanında, cevabı akış halinde gönderen bir FastAPI servisi var</li>
-            <li>Docker ile tek komutla kuruluyor</li>
+            <li><b>Her cevap kaynağını gösteriyor.</b> Hangi bölümlerden üretildiği altında yazıyor, doğruluğu kontrol edilebiliyor.</li>
+            <li><b>Arama indeksi (FAISS) yalnızca bellekte.</b> Yüklenen belgelerin indeksi diske yazılmıyor.</li>
+            <li><b>Arayüz ve API ayrı.</b> Streamlit ekranının yanında cevabı akış hâlinde gönderen bir FastAPI servisi var.</li>
+            <li><b>Docker ile tek komutla kuruluyor.</b></li>
           </ul>
         </section>
         </div>
@@ -84,17 +88,8 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Benzer bir iş mi istiyorsunuz?</h2>
-        <p>Ne yapmak istediğinizi birkaç cümleyle yazmanız yeter.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=Proje%20hakk%C4%B1nda">Projenizi anlatın</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_TR.pdf" target="_blank" rel="noopener">Özgeçmişim</a>
-        </div>
-      </div>
-      <a class="next" href="/projeler/expotrack.html"><h2>ExpoTrack</h2><span>Sonraki iş</span></a>
+    <div class="section wrap">
+      <a class="next" href="/projeler/alaz-kombi.html"><h2>Alaz Kombi</h2><span>Sonraki proje</span></a>
     </div>
   </main>
 

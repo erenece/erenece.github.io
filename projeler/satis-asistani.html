@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
     </nav>
     <a class="nav__lang" href="/en/projects/satis-asistani.html" hreflang="en" title="Switch to English">EN</a>
     <a class="btn btn--main" href="/#iletisim">İletişim</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menü</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
       <a href="/#iletisim">İletişim</a>
   </nav>
 
@@ -55,16 +55,24 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>Hangi sorunu çözüyor?</h2>
-          <p>Müşteri bir ürünü sorduğunda iki şey zorlaşır: onlarca ürünün farkını akılda tutmak ve “pahalı” ya da “zaten evde var” gibi itirazlara o an doğru cevabı vermek.</p>
+          <h2>Sorun</h2>
+          <p>Mağazada çalışırken iki şeyin zor olduğunu gördüm: onlarca ürünün farkını akılda tutmak ve “pahalı” ya da “zaten evde var” diyen müşteriye o an doğru cevabı vermek.</p>
         </section>
         <section>
-          <h2>Neler var?</h2>
+          <h2>Benim payım</h2>
           <ul>
-            <li>99 ürün; her biri için özellikler, uygun müşteri, anlatım ve itiraz cevapları</li>
-            <li>Türkçe karakter gerektirmeyen arama: “cay” yazınca çay makineleri gelir</li>
-            <li>Fiyat değişince satış metinlerindeki rakamlar da birlikte güncelleniyor</li>
-            <li>Telefonun ana ekranına uygulama gibi ekleniyor</li>
+            <li>Fikri ve her ürünün cevapladığı dört soruyu belirledim: özellikler, kime uygun, nasıl anlatılır, itiraza ne denir</li>
+            <li>Arayüzü tasarladım, uygulamayı React ile geliştirip yayına aldım</li>
+            <li>99 ürünün satış metnini yapay zekâyla taslak olarak hazırladım, mağaza deneyimimle düzelttim</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Teknik kararlar</h2>
+          <ul>
+            <li><b>Ürün verisi ile satış metni ayrı dosyalarda.</b> Fiyatlar yenilenirken elle düzeltilen metinlerin üzerine yazılmıyor.</li>
+            <li><b>Metinlerde rakam yerine yer tutucu var.</b> Fiyat değişince itiraz cevabındaki tutar da onunla birlikte değişiyor.</li>
+            <li><b>Arama ve filtre adres satırında tutuluyor.</b> Üründen geri dönünce liste kaldığı yerden devam ediyor, bağlantı da paylaşılabiliyor.</li>
+            <li><b>PWA olarak kuruluyor.</b> Uygulama mağazası gerekmeden telefonun ana ekranına ekleniyor.</li>
           </ul>
         </section>
         <section>
@@ -90,17 +98,8 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Benzer bir iş mi istiyorsunuz?</h2>
-        <p>Ne yapmak istediğinizi birkaç cümleyle yazmanız yeter.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=Proje%20hakk%C4%B1nda">Projenizi anlatın</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_TR.pdf" target="_blank" rel="noopener">Özgeçmişim</a>
-        </div>
-      </div>
-      <a class="next" href="/projeler/reklam-kulesi.html"><h2>Reklam Kulesi</h2><span>Sonraki iş</span></a>
+    <div class="section wrap">
+      <a class="next" href="/projeler/reklam-kulesi.html"><h2>Reklam Kulesi</h2><span>Sonraki proje</span></a>
     </div>
   </main>
 

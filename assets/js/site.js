@@ -1,15 +1,7 @@
-/* Küçük yardımcılar: öne çıkan işteki telefon ekranı, e-posta kopyalama, menü */
+/* Küçük yardımcılar: e-posta kopyalama, menü */
 document.documentElement.classList.add('js');
 
-// Öne çıkan iş: basılan adımın ekranı telefonda açılır
-const steps = [...document.querySelectorAll('.step')];
-const screens = [...document.querySelectorAll('.phone img')];
-steps.forEach((step, n) => step.addEventListener('click', () => {
-  steps.forEach((s, i) => s.setAttribute('aria-pressed', i === n));
-  screens.forEach((s, i) => s.classList.toggle('is-on', i === n));
-}));
-
-// Hakkımda: telefonda deneyim, araçlar ve sertifikalar kapalı başlar, sayfa uzamaz
+// Hakkımda: telefonda eğitim, araçlar ve sertifikalar kapalı başlar, sayfa uzamaz
 const narrow = matchMedia('(max-width: 800px)');
 const fold = () => document.querySelectorAll('.fold').forEach((f) => { f.open = !narrow.matches; });
 fold();

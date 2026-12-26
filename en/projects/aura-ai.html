@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/en/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
     </nav>
     <a class="nav__lang" href="/projeler/aura-ai.html" hreflang="tr" title="Türkçe sürüm">TR</a>
     <a class="btn btn--main" href="/en/#contact">Contact</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menu</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
       <a href="/en/#contact">Contact</a>
   </nav>
 
@@ -55,17 +55,24 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>What problem does it solve?</h2>
-          <p>In a small shop the same person packs orders and answers messages. Aura takes over the repeating questions about orders, stock and shipping.</p>
+          <h2>The problem</h2>
+          <p>In a small shop the same person packs orders and answers messages. Questions about orders, stock and shipping repeat all day.</p>
         </section>
         <section>
-          <h2>How does it work?</h2>
+          <h2>My part</h2>
+          <p>I entered the “Autonomous AI Agents” category alone and built the agent, the FastAPI service, the database and the admin panel.</p>
+        </section>
+        <section>
+          <h2>Technical decisions</h2>
           <ul>
-            <li>A Gemini 2.5 Flash agent with 13 tools builds its answer from the store’s own records</li>
-            <li>It searches the product catalogue by meaning (RAG)</li>
-            <li>Stock, orders, suppliers and shipping run on FastAPI + SQLite</li>
-            <li>I built it alone for the “Autonomous AI Agents” category</li>
+            <li><b>The model doesn’t guess.</b> It has 13 tools to query the store’s order, stock and shipping records, and answers from those.</li>
+            <li><b>Product search works by meaning (RAG).</b> Keyword search is the fallback.</li>
+            <li><b>The system doesn’t wait to be asked.</b> A background task finds late shipments and low stock and sends an alert.</li>
           </ul>
+        </section>
+        <section>
+          <h2>Limits</h2>
+          <p>This is a hackathon prototype: it runs on sample store data, and shipping updates are simulated in the demo.</p>
         </section>
         </div>
         <dl class="meta">
@@ -84,16 +91,7 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Want something like this?</h2>
-        <p>A few sentences about what you want are enough.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=About%20a%20project">Tell me about your project</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_EN.pdf" target="_blank" rel="noopener">My resume</a>
-        </div>
-      </div>
+    <div class="section wrap">
       <a class="next" href="/en/projects/gastromic.html"><h2>Gastromic</h2><span>Next project</span></a>
     </div>
   </main>

@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/en/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
     </nav>
     <a class="nav__lang" href="/projeler/satis-asistani.html" hreflang="tr" title="Türkçe sürüm">TR</a>
     <a class="btn btn--main" href="/en/#contact">Contact</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menu</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
       <a href="/en/#contact">Contact</a>
   </nav>
 
@@ -55,16 +55,24 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>What problem does it solve?</h2>
-          <p>When a customer asks about a product, two things get hard: remembering the differences between dozens of products, and answering “it’s expensive” or “I already have one” on the spot.</p>
+          <h2>The problem</h2>
+          <p>While working in a store I saw that two things were hard: remembering the differences between dozens of products, and giving the right answer on the spot to “it’s expensive” or “I already have one”.</p>
         </section>
         <section>
-          <h2>What’s inside?</h2>
+          <h2>My part</h2>
           <ul>
-            <li>99 products, each with features, target customer, talking points and objection answers</li>
-            <li>Search that doesn’t need Turkish characters: typing “cay” finds “çay” products</li>
-            <li>When a price changes, the figures inside the sales texts update with it</li>
-            <li>Can be added to the home screen like an app</li>
+            <li>I defined the idea and the four questions every product answers: features, who it suits, how to present it, how to handle objections</li>
+            <li>I designed the interface, built the app in React and launched it</li>
+            <li>I drafted the sales texts for 99 products with AI and corrected them with my store experience</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Technical decisions</h2>
+          <ul>
+            <li><b>Product data and sales texts live in separate files.</b> Refreshing prices never overwrites the texts edited by hand.</li>
+            <li><b>Texts use placeholders instead of figures.</b> When a price changes, the amount inside the objection answer changes with it.</li>
+            <li><b>Search and filters are kept in the URL.</b> Going back from a product returns to the same list, and the link can be shared.</li>
+            <li><b>It installs as a PWA.</b> Staff add it to their home screen without an app store.</li>
           </ul>
         </section>
         <section>
@@ -90,16 +98,7 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Want something like this?</h2>
-        <p>A few sentences about what you want are enough.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=About%20a%20project">Tell me about your project</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_EN.pdf" target="_blank" rel="noopener">My resume</a>
-        </div>
-      </div>
+    <div class="section wrap">
       <a class="next" href="/en/projects/reklam-kulesi.html"><h2>Reklam Kulesi</h2><span>Next project</span></a>
     </div>
   </main>

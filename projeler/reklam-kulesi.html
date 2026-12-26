@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
     </nav>
     <a class="nav__lang" href="/en/projects/reklam-kulesi.html" hreflang="en" title="Switch to English">EN</a>
     <a class="btn btn--main" href="/#iletisim">İletişim</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menü</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
       <a href="/#iletisim">İletişim</a>
   </nav>
 
@@ -55,20 +55,29 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>Neden yaptım?</h2>
+          <h2>Sorun</h2>
           <p>Birden çok reklam hesabını yönetirken her birine her gün tek tek bakmak gerekiyor. Bir ödeme sorunu ya da sonuç getirmeyen bir kelime gözden kaçınca para boşa gidiyor.</p>
         </section>
         <section>
-          <h2>Neler yapıyor?</h2>
+          <h2>Benim payım</h2>
           <ul>
-            <li>Sorunu, neden önemli olduğunu ve önerilen adımı aynı kartta gösteriyor</li>
-            <li>Aylık bütçenin gidişatını her müşteri için ayrı izliyor</li>
-            <li>Hiçbir değişikliği onay almadan reklam hesabına göndermiyor</li>
+            <li>Reklam yönetirken hangi sorunun acil olduğunu belirleyip uyarı kurallarına çevirdim</li>
+            <li>Paneli, veritabanını, Google Ads ve Meta bağlantılarını kurdum</li>
+            <li>Paneli kendi işimde kullanıyorum</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Teknik kararlar</h2>
+          <ul>
+            <li><b>Hiçbir değişiklik onaysız gitmiyor.</b> Yapay zekâ yalnızca okuyor ve öneri açıyor; onaylama aracı ona bilerek verilmedi.</li>
+            <li><b>Uyarı kuralları arayüzden ayrı ve testli.</b> Eşikler panelden değiştirilebiliyor.</li>
+            <li><b>Bir hesap hata verirse diğerleri devam ediyor.</b> Sorun panelde görünüyor, eski uyarılar silinmiyor.</li>
+            <li><b>Veritabanı SQLite.</b> Tek kullanıcılı bir araç için ayrı sunucu gerekmiyor, yedeği tek dosya.</li>
           </ul>
         </section>
         <section>
           <h2>Ekrandaki veriler</h2>
-          <p>Görüntüler panelin örnek veriyle çalışan demo sürümünden alındı; gerçek müşteri bilgisi içermez.</p>
+          <p>Görüntüler örnek veriyle çalışan demo sürümünden alındı; gerçek müşteri bilgisi içermez.</p>
         </section>
         </div>
         <dl class="meta">
@@ -86,17 +95,8 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Benzer bir iş mi istiyorsunuz?</h2>
-        <p>Ne yapmak istediğinizi birkaç cümleyle yazmanız yeter.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=Proje%20hakk%C4%B1nda">Projenizi anlatın</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_TR.pdf" target="_blank" rel="noopener">Özgeçmişim</a>
-        </div>
-      </div>
-      <a class="next" href="/projeler/aura-ai.html"><h2>Aura.AI</h2><span>Sonraki iş</span></a>
+    <div class="section wrap">
+      <a class="next" href="/projeler/aura-ai.html"><h2>Aura.AI</h2><span>Sonraki proje</span></a>
     </div>
   </main>
 

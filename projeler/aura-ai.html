@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
     </nav>
     <a class="nav__lang" href="/en/projects/aura-ai.html" hreflang="en" title="Switch to English">EN</a>
     <a class="btn btn--main" href="/#iletisim">İletişim</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menü</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menü">
-      <a href="/#isler">İşler</a>
-      <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#projeler">Projeler</a>
       <a href="/#hakkimda">Hakkımda</a>
+      <a href="/#deneyim">Deneyim</a>
       <a href="/#iletisim">İletişim</a>
   </nav>
 
@@ -55,17 +55,24 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>Hangi sorunu çözüyor?</h2>
-          <p>Küçük mağazalarda aynı kişi hem ürün hazırlar hem mesaj cevaplar. Aura, tekrar eden sipariş, stok ve kargo sorularını üstlenir.</p>
+          <h2>Sorun</h2>
+          <p>Küçük mağazalarda aynı kişi hem ürün hazırlar hem mesaj cevaplar. Sipariş, stok ve kargo soruları gün boyu tekrar eder.</p>
         </section>
         <section>
-          <h2>Nasıl çalışıyor?</h2>
+          <h2>Benim payım</h2>
+          <p>“Otonom Yapay Zekâ Ajanları” kategorisine tek kişi katıldım. Ajanı, FastAPI servisini, veritabanını ve yönetim panelini ben geliştirdim.</p>
+        </section>
+        <section>
+          <h2>Teknik kararlar</h2>
           <ul>
-            <li>13 araç kullanabilen bir Gemini 2.5 Flash ajanı, cevabı mağazanın gerçek kayıtlarından üretiyor</li>
-            <li>Ürün kataloğunda anlama göre arama yapıyor (RAG)</li>
-            <li>Stok, sipariş, tedarikçi ve kargo takibi FastAPI + SQLite üzerinde</li>
-            <li>“Otonom Yapay Zekâ Ajanları” kategorisi için tek başıma geliştirdim</li>
+            <li><b>Model bilgiyi tahmin etmiyor.</b> 13 araçla mağazanın sipariş, stok ve kargo kayıtlarını sorgulayıp cevabı oradan kuruyor.</li>
+            <li><b>Ürün araması anlama göre çalışıyor (RAG).</b> Yedeği kelime araması.</li>
+            <li><b>Sistem soru beklemiyor.</b> Arka plan görevi geciken kargoyu ve biten stoğu bulup haber veriyor.</li>
           </ul>
+        </section>
+        <section>
+          <h2>Sınırları</h2>
+          <p>Bu bir hackathon prototipi: örnek mağaza verisiyle çalışıyor ve kargo hareketleri demoda simüle ediliyor.</p>
         </section>
         </div>
         <dl class="meta">
@@ -84,17 +91,8 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Benzer bir iş mi istiyorsunuz?</h2>
-        <p>Ne yapmak istediğinizi birkaç cümleyle yazmanız yeter.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=Proje%20hakk%C4%B1nda">Projenizi anlatın</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_TR.pdf" target="_blank" rel="noopener">Özgeçmişim</a>
-        </div>
-      </div>
-      <a class="next" href="/projeler/gastromic.html"><h2>Gastromic</h2><span>Sonraki iş</span></a>
+    <div class="section wrap">
+      <a class="next" href="/projeler/gastromic.html"><h2>Gastromic</h2><span>Sonraki proje</span></a>
     </div>
   </main>
 

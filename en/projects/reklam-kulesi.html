@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/en/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
     </nav>
     <a class="nav__lang" href="/projeler/reklam-kulesi.html" hreflang="tr" title="Türkçe sürüm">TR</a>
     <a class="btn btn--main" href="/en/#contact">Contact</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menu</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
       <a href="/en/#contact">Contact</a>
   </nav>
 
@@ -55,15 +55,24 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>Why did I build it?</h2>
+          <h2>The problem</h2>
           <p>Managing several ad accounts means opening each one every day. When a payment problem or a keyword with no results slips by, money is wasted.</p>
         </section>
         <section>
-          <h2>What does it do?</h2>
+          <h2>My part</h2>
           <ul>
-            <li>Shows the problem, why it matters and the suggested step in one card</li>
-            <li>Tracks the monthly budget pace for each client</li>
-            <li>Never sends a change to an ad account without approval</li>
+            <li>I turned what I know from managing ads into rules that decide which problem is urgent</li>
+            <li>I built the panel, the database and the Google Ads and Meta connections</li>
+            <li>I use the panel in my own work</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Technical decisions</h2>
+          <ul>
+            <li><b>No change goes out without approval.</b> The AI can only read and suggest; it was deliberately given no approval tool.</li>
+            <li><b>Alert rules are separate from the interface and tested.</b> Thresholds can be changed from the panel.</li>
+            <li><b>If one account fails, the others carry on.</b> The error shows in the panel and existing alerts are kept.</li>
+            <li><b>The database is SQLite.</b> A single-user tool needs no separate server, and the backup is one file.</li>
           </ul>
         </section>
         <section>
@@ -86,16 +95,7 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Want something like this?</h2>
-        <p>A few sentences about what you want are enough.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=About%20a%20project">Tell me about your project</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_EN.pdf" target="_blank" rel="noopener">My resume</a>
-        </div>
-      </div>
+    <div class="section wrap">
       <a class="next" href="/en/projects/aura-ai.html"><h2>Aura.AI</h2><span>Next project</span></a>
     </div>
   </main>

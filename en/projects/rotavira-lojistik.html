@@ -28,18 +28,18 @@
   <header class="nav">
     <a class="nav__name" href="/en/">Ece Eren</a>
     <nav class="nav__links" aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
     </nav>
     <a class="nav__lang" href="/projeler/rotavira-lojistik.html" hreflang="tr" title="Türkçe sürüm">TR</a>
     <a class="btn btn--main" href="/en/#contact">Contact</a>
     <button class="btn nav__toggle" type="button" popovertarget="menu">Menu</button>
   </header>
   <nav class="menu" id="menu" popover aria-label="Menu">
-      <a href="/en/#work">Work</a>
-      <a href="/en/#services">Services</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/#about">About</a>
+      <a href="/en/#experience">Experience</a>
       <a href="/en/#contact">Contact</a>
   </nav>
 
@@ -55,12 +55,17 @@
       <div class="project__body">
         <div class="prose">
         <section>
-          <h2>What did I do?</h2>
+          <h2>My part</h2>
           <ul>
+            <li>Design and development, with a visual language built from the navy and gold of the logo</li>
             <li>A four-step quote form: service, cargo, contact and confirmation</li>
-            <li>Separate sections for road, sea, air, international transport and storage</li>
-            <li>Call and WhatsApp buttons within reach on every page</li>
-            <li>A visual language built from the navy and gold of the logo</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Technical decisions</h2>
+          <ul>
+            <li><b>The form goes to WhatsApp, not a server.</b> The details become a ready-made message, so no back end is needed.</li>
+            <li><b>No framework, just HTML, CSS and JavaScript.</b> A five-page site doesn’t need a build step.</li>
           </ul>
         </section>
         <section>
@@ -88,17 +93,8 @@
       </div>
     </article>
 
-    <!-- ===== ÇAĞRI ===== -->
-    <section class="section wrap">
-      <div class="ask">
-        <h2>Want a website like this?</h2>
-        <p>A few sentences about what you want are enough.</p>
-        <div class="btns">
-          <a class="btn btn--dark" href="mailto:eceeren.dev@gmail.com?subject=About%20a%20project">Tell me about your project</a>
-          <a class="btn btn--line" href="/assets/cv/Ece_Eren_CV_EN.pdf" target="_blank" rel="noopener">My resume</a>
-        </div>
-      </div>
-      <a class="next" href="/en/projects/korva-fitness.html"><h2>Korva Fitness</h2><span>Next project</span></a>
+    <div class="section wrap">
+      <a class="next" href="/en/projects/expotrack.html"><h2>ExpoTrack</h2><span>Next project</span></a>
     </div>
   </main>
 
