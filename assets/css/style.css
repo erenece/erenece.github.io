@@ -242,7 +242,7 @@ p { text-wrap: pretty; }
 .contact__cv { margin-top: 32px; }
 
 .foot { margin-top: var(--gap-section); overflow: clip; }
-.foot__row { display: flex; flex-wrap: wrap; gap: 12px 28px; color: var(--muted); font-size: 0.9688rem; }
+.foot__row { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 12px 28px; color: var(--muted); font-size: 0.9688rem; }
 .foot__row > :first-child { margin-right: auto; }
 .foot__row a { padding-block: 4px; transition: color 0.2s; }
 .foot__name { text-align: center; margin-top: 28px; font-size: 23.4vw; font-weight: 650; line-height: 0.74; letter-spacing: -0.06em; white-space: pre; user-select: none; -webkit-user-select: none; padding-top: 0.08em; margin-bottom: -0.03em; }
